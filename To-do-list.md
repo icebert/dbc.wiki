@@ -1,6 +1,5 @@
 There are a lot of work remain to be done to make the DBC a complete DBMS. The fellowing are some important points.
 
-### To do list: 
  * Put all the file descriptors in a pool to manage them so as not to open the same file twice at the same time.
 
  * Create the restrains like check and unique and so on for the system catalog table when creating a database, this can be done be execute a script.
